@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Movie Poster</title>
+    <!-- Missing external CSS, using inline to fail tests -->
+    <style>
+        body {
+            background-color: grey; /* Wrong color */
+            color: black; /* Wrong color */
+        }
+        .hero-section {
+            /* Missing flexbox completely */
+            display: block;
+            text-align: center;
+        }
+        .poster {
+            width: 200px;
+            /* Missing border radius, missing shadow */
+        }
+        /* Missing hover effects */
+    </style>
+</head>
+<body>
+    <div class="hero-section">
+        <div class="poster-card">
+            <img class="poster" src="https://picsum.photos/200/300?random=1" alt="The Matrix">
+            <h2>The Matrix</h2>
+            <p>Action / Sci-Fi - 8.7/10</p>
+        </div>
+        <div class="poster-card">
+            <img class="poster" src="https://picsum.photos/200/300?random=2" alt="Inception">
+            <h2>Inception</h2>
+            <p>Action / Sci-Fi - 8.8/10</p>
+        </div>
+    </div>
+</body>
+</html>
